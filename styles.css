@@ -169,8 +169,13 @@ h2 { margin: 0; max-width: 18ch; font: 600 clamp(2.1rem, 5vw, 3.75rem)/1.02 var(
 .text-link:hover { color: var(--accent); }
 .hero-support { margin: 1.25rem 0 0; font-size: .9375rem; }
 .hero-support a { display: inline-flex; align-items: center; gap: .55rem; color: var(--muted); text-decoration: none; border-bottom: 1px solid rgba(var(--accent-rgb), .35); padding-bottom: .15rem; }
-.hero-support a strong { color: var(--accent); font-weight: 600; }
+.hero-support a strong { white-space: nowrap; color: var(--accent); font-weight: 600; }
 .hero-support a:hover { color: var(--ink); border-color: var(--accent); }
+.work-hero-top { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; }
+.work-hero-name { flex: none !important; margin: 0; font: 600 .875rem/1.2 var(--text); letter-spacing: .02em; color: var(--muted); }
+.hero-support a { max-width: 100%; padding: .55rem .9rem; border: 1px solid rgba(var(--accent-rgb), .35); border-radius: 999px; background: rgba(var(--accent-rgb), .07); color: var(--ink); line-height: 1.4; }
+.hero-support a:hover { background: rgba(var(--accent-rgb), .12); }
+.hero-support .live-dot { flex: none; }
 @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
 
 @media (hover: hover) and (pointer: fine) {
