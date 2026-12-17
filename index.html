@@ -6,25 +6,24 @@
   <title>Mark Velasquez · Project Manager Lead, The Last Mile</title>
   <meta name="description" content="Mark Velasquez, Project Manager Lead at The Last Mile, a Claude Corps host organization. Salesforce admin and builder, Claude Corps hackathon winner, and former remote coding instructor.">
   <meta name="author" content="Mark Velasquez">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#07080b">
   <link rel="canonical" href="https://mcvelasquez45.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Mark Velasquez">
-  <meta property="og:title" content="Mark Velasquez · Project Manager Lead, The Last Mile">
-  <meta property="og:description" content="Salesforce systems, AI and Claude integration, and program operations for reentry.">
+  <meta property="og:title" content="Mark Velasquez · Systems that connect">
+  <meta property="og:description" content="Project Manager Lead at The Last Mile. Salesforce systems, AI and Claude integration, and program operations for reentry.">
   <meta property="og:url" content="https://mcvelasquez45.github.io/">
   <meta property="og:image" content="https://mcvelasquez45.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mark Velasquez, Project Manager Lead at The Last Mile">
+  <meta property="og:image:alt" content="Mark Velasquez, Project Manager Lead at The Last Mile. Systems that connect.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mark Velasquez · Project Manager Lead, The Last Mile">
-  <meta name="twitter:description" content="Salesforce systems, AI and Claude integration, and program operations for reentry.">
+  <meta name="twitter:title" content="Mark Velasquez · Systems that connect">
+  <meta name="twitter:description" content="Project Manager Lead at The Last Mile. Salesforce systems, AI and Claude integration, and program operations for reentry.">
   <meta name="twitter:image" content="https://mcvelasquez45.github.io/og-image.png">
-  <meta name="twitter:image:alt" content="Mark Velasquez, Project Manager Lead at The Last Mile">
+  <meta name="twitter:image:alt" content="Mark Velasquez, Project Manager Lead at The Last Mile. Systems that connect.">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -32,15 +31,28 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Sora:wght@500;600;700&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js",
+      "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.15.1/+esm",
+      "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.15.1/ScrollTrigger.js/+esm",
+      "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.3.31/+esm"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top">Mark Velasquez</a>
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Mark Velasquez</a>
       <nav aria-label="Primary">
         <ul class="nav">
           <li><a href="#work">Work</a></li>
@@ -53,9 +65,14 @@
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap">
-        <p class="eyebrow">Project Manager Lead · The Last Mile</p>
+      <div class="hero-visual" aria-hidden="true">
+        <img class="net-static" src="network.svg" alt="" width="1200" height="900" fetchpriority="low">
+        <div class="net-labels"></div>
+      </div>
+      <div class="wrap hero-content">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Project Manager Lead · The Last Mile</p>
         <h1 id="hero-title">Mark Velasquez</h1>
+        <p class="tagline">Systems that connect.</p>
         <p class="lede">I build Salesforce systems and Claude-powered tools that help reentry programs run well.</p>
         <p class="why">Technology changed my life, and I’m opening that door for the people coming behind me.</p>
         <div class="actions">
@@ -69,21 +86,34 @@
           </a>
         </div>
       </div>
+      <a class="scroll-cue" href="#what"><span>Scroll</span><span class="sr-only"> to What I do</span></a>
     </section>
 
     <section class="section" id="what" aria-labelledby="what-title">
       <div class="wrap">
-        <h2 id="what-title" class="section-title">What I do</h2>
-        <div class="grid grid-3">
-          <article class="card">
+        <header class="section-head" data-reveal>
+          <p class="kicker">01 · What I do</p>
+          <h2 id="what-title">Three systems, one mission.</h2>
+        </header>
+        <div class="grid grid-3" data-stagger>
+          <article class="card pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 8.5a3.75 3.75 0 0 1 .5 7.47V16"/><path d="M7 18h10"/></svg>
+            </span>
             <h3>Salesforce systems</h3>
             <p>Admin and builder. I configure and extend Salesforce so it fits the way program teams actually work.</p>
           </article>
-          <article class="card">
+          <article class="card pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="1.8"/><circle cx="19" cy="6" r="1.8"/><circle cx="5" cy="18" r="1.8"/><circle cx="19" cy="18" r="1.8"/><path d="M6.4 7.2 10 10.3M17.6 7.2 14 10.3M6.4 16.8 10 13.7M17.6 16.8 14 13.7"/></svg>
+            </span>
             <h3>AI and Claude integration</h3>
-            <p>I put Claude to work inside real workflows, with clear guardrails and a person in the loop where it matters. The Last Mile is a Claude Corps host organization.</p>
+            <p>I put Claude to work inside real workflows, with clear guardrails and a person in the loop where it matters.</p>
           </article>
-          <article class="card">
+          <article class="card pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M6 19V9l6-4 6 4v10"/><path d="M10 19v-5h4v5"/></svg>
+            </span>
             <h3>Program operations for reentry</h3>
             <p>At The Last Mile, I lead projects that connect technology to the education and reentry work behind the mission, from planning through delivery.</p>
           </article>
@@ -93,41 +123,48 @@
 
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <h2 id="work-title" class="section-title">Selected work</h2>
-        <ul class="grid grid-2 work-list" role="list">
-          <li class="card work">
+        <header class="section-head" data-reveal>
+          <p class="kicker">02 · Selected work</p>
+          <h2 id="work-title">Things I’ve built and taught.</h2>
+        </header>
+        <ul class="grid work-grid" role="list" data-stagger>
+          <li class="card work work-feature">
             <h3><a href="https://github.com/MCVelasquez45/polygonio-mcp">AI-Trader</a></h3>
-            <p>An options research and paper-trading terminal. A React and TypeScript client, Node and Python services, and an AI analyst that works through MCP market-data tools.</p>
-            <p class="tags">TypeScript · Node.js · Python · MCP</p>
+            <p>An options research and paper-trading terminal: a React and TypeScript client, Node and Python services, and an AI analyst that works through MCP market-data tools.</p>
+            <ul class="chips" aria-label="Tech"><li>TypeScript</li><li>Node.js</li><li>Python</li><li>MCP</li></ul>
           </li>
           <li class="card work">
             <h3><a href="https://github.com/MCVelasquez45/edith-cli">EDITH CLI</a></h3>
-            <p>A local-first AI coding agent for the terminal. It runs on local models, keeps sessions, and asks for approval before anything destructive.</p>
-            <p class="tags">Node.js · Ollama · MCP · CLI</p>
+            <p>A local-first AI coding agent for the terminal. It runs on local models, keeps sessions, and asks before anything destructive.</p>
+            <ul class="chips" aria-label="Tech"><li>Node.js</li><li>Ollama</li><li>MCP</li><li>CLI</li></ul>
           </li>
           <li class="card work">
             <h3><a href="https://github.com/MCVelasquez45/room-for-all2025">Room for All</a></h3>
-            <p>A single-page site for a transitional housing initiative for returning citizens and neighbors facing housing instability, with program content and contact flows for housing, donations, and partners.</p>
-            <p class="tags">React · Vite · Accessibility</p>
+            <p>A site for a transitional housing initiative for returning citizens and neighbors facing housing instability, with contact flows for housing, donations, and partners.</p>
+            <ul class="chips" aria-label="Tech"><li>React</li><li>Vite</li><li>Accessibility</li></ul>
           </li>
           <li class="card work">
             <h3><a href="https://github.com/MCVelasquez45/JWT">MERN JWT lesson</a></h3>
-            <p>A teaching build of JWT authentication on the MERN stack, with separate instructor and student guides alongside working client and server code.</p>
-            <p class="tags">MongoDB · Express · React · Node.js</p>
+            <p>A teaching build of JWT authentication on the MERN stack, with instructor and student guides alongside working client and server code.</p>
+            <ul class="chips" aria-label="Tech"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul>
           </li>
           <li class="card work">
             <h3><a href="https://github.com/MCVelasquez45/polygonio-guide">Polygon.io student guide</a></h3>
             <p>A student guide to market-data APIs: finding endpoints, using REST and WebSockets, and working through practice labs.</p>
-            <p class="tags">JavaScript · REST · WebSockets</p>
+            <ul class="chips" aria-label="Tech"><li>JavaScript</li><li>REST</li><li>WebSockets</li></ul>
           </li>
         </ul>
       </div>
     </section>
 
     <section class="section" id="background" aria-labelledby="bg-title">
-      <div class="wrap">
-        <h2 id="bg-title" class="section-title">Background</h2>
-        <ol class="timeline" role="list">
+      <div class="wrap bg-layout">
+        <header class="section-head" data-reveal>
+          <p class="kicker">03 · Background</p>
+          <h2 id="bg-title">From the classroom to the program floor.</h2>
+          <p class="edu">University of Phoenix · Based in Phoenix, AZ</p>
+        </header>
+        <ol class="timeline" role="list" data-stagger>
           <li>
             <h3>Remote coding instructor</h3>
             <p>Taught coding remotely and wrote the lesson plans and student guides to go with it. Several of them live on my GitHub.</p>
@@ -145,13 +182,13 @@
             <p>Won the Claude Corps hackathon, run through Accenture.</p>
           </li>
         </ol>
-        <p class="edu">Education: University of Phoenix. Based in Phoenix, AZ.</p>
       </div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <h2 id="contact-title" class="section-title">Contact</h2>
+      <div class="wrap contact-inner" data-reveal>
+        <p class="kicker">04 · Contact</p>
+        <h2 id="contact-title">Let’s connect.</h2>
         <p class="contact-lede">The best way to reach me is LinkedIn. My code is on GitHub.</p>
         <div class="actions">
           <a class="btn btn-primary" href="https://www.linkedin.com/in/mark-velasquez4545" rel="me noopener" target="_blank">Message me on LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
